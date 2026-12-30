@@ -41,8 +41,6 @@ google_analytics:
     tracking_id: G-TX94SBSL5Q
 disqus:
   shortname: # Disqus shortname, e.g. "my_disqus_shortname"
-twitter:
-  username: mmistakes # site's Twitter username
 
 # Liquid
 liquid:
@@ -111,20 +109,14 @@ defaults:
 author:
   name: JoonSimJoon
   picture: /images/JoonSimJoon_profile.jpg
-  email: wesley0940@gmail.com
+  email: wesley2003@kookmin.ac.kr
   links:
-    - title: Instagram
-      url: https://www.instagram.com/joonsimjoon_/
-      icon: fab fa-instagram
     - title: GitHub
       url: https://github.com/JoonSimJoon/
       icon: fab fa-github-square
 
 # Footer Links
 footer_links:
-  - title: Instagram
-    url: https://www.instagram.com/joonsimjoon_/
-    icon: fab fa-instagram
   - title: GitHub
     url: https://github.com/JoonSimJoon/
     icon: fab fa-github-square

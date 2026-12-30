@@ -1,8 +1,377 @@
 ---
-layout: home
-excerpt: "A simple and clean responsive Jekyll theme for words and photos."
-show_excerpts: true
-paginate: true
-entries_layout: list
+layout: none
+title: Joon Sim
 ---
 
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joon Sim · Computer Science</title>
+    <meta
+      name="description"
+      content="Joon Sim, a computer science undergraduate at Kookmin University in Seoul. Work on AI for materials simulation, embedded systems and robotics."
+    />
+    <link rel="canonical" href="https://joonsimjoon.github.io/" />
+    <link rel="preload" as="font" href="assets/portfolio/playfair.woff2" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/portfolio/portfolio.css" />
+    <script src="assets/portfolio/portfolio.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#about">Skip to profile</a>
+    <header tabindex="-1" id="home">
+      <img src="assets/portfolio/seoul.jpg" alt="" fetchpriority="high" />
+      <div>
+        <h1>Joon Sim</h1>
+        <p>
+          <span>AI for Science</span><i aria-hidden="true">·</i><span>Multi-Agent Systems</span
+          ><i aria-hidden="true">·</i><span>Embedded Systems</span>
+        </p>
+      </div>
+      <a class="enter" href="#about" aria-label="Read my profile"
+        ><svg width="28" height="38" viewBox="0 0 28 38" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M14 4v26m-9-9 9 9 9-9" /></svg
+      ></a>
+    </header>
+    <nav aria-label="Main">
+      <div class="navbody">
+        <a class="brand" href="#home">Joon Sim</a>
+        <button hidden aria-controls="links" aria-label="Menu" class="menu" aria-expanded="false">
+          <svg width="23" height="21" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M1 5h21M1 11h21M1 17h21" />
+          </svg>
+        </button>
+        <div id="links" class="links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#work">Projects</a>
+          <a href="#awards">Activities</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+          <a href="/posts/">Blog</a>
+          <a href="Joon-Sim-CV.pdf">CV</a>
+        </div>
+      </div>
+    </nav>
+    <main class="wrap">
+      <section id="about" class="intro" tabindex="-1">
+        <div>
+          <h2>Joon Sim <span lang="ko">심준</span></h2>
+          <p>
+            I’m a computer science undergraduate at
+            <a href="https://www.kookmin.ac.kr/">Kookmin University</a> in Seoul and the second president of
+            AIM, our College of Software’s AI club.
+          </p>
+          <p>
+            At the <a href="#experience">Computational Materials Science Laboratory</a>, I build tools that
+            help researchers choose parameters for materials simulations, run experiments and interpret the
+            results. I’m interested in how AI agents can use scientific knowledge to make those choices.
+          </p>
+          <p>
+            I also work on systems with tight constraints, from a
+            <a href="#j2vm">virtual machine for embedded devices</a> to a
+            <a href="#robot">robot exploring an unfamiliar room</a>.
+          </p>
+          <div class="actions">
+            <a href="Joon-Sim-CV.pdf" download
+              ><svg
+                width="17"
+                height="18"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path d="M10 1v12m-5-5 5 5 5-5M3 13v5h14v-5" /></svg
+              >Download CV (PDF)</a
+            >
+            <a href="mailto:wesley2003@kookmin.ac.kr">wesley2003@kookmin.ac.kr</a>
+            <a href="https://github.com/JoonSimJoon">GitHub</a>
+          </div>
+        </div>
+        <aside>
+          <h3>Research interests</h3>
+          <ul>
+            <li>AI for science</li>
+            <li>Multi-agent systems</li>
+            <li>Knowledge representation</li>
+            <li>Embedded systems</li>
+            <li>Autonomous robotics</li>
+          </ul>
+        </aside>
+      </section>
+      <section id="experience" tabindex="-1">
+        <h2 class="rule">Experience</h2>
+        <div class="entry">
+          <span class="date">Apr 2026 – Present</span>
+          <div>
+            <h3>Computational Materials Science Laboratory (CMSL)</h3>
+            <p class="role">AI &amp; Backend Developer</p>
+            <p>
+              I build REST APIs with Python and FastAPI for a phase-field model (PFM) simulation platform. A
+              multi-agent system plans runs, recommends parameters and analyzes results. A locally hosted
+              gpt-oss-120b model uses an ontology in Neo4j to guide parameter selection. I also automated
+              simulation runs, result tracking and analysis with VTK.
+            </p>
+          </div>
+        </div>
+        <div class="entry" id="j2vm" tabindex="-1">
+          <span class="date">Aug 2025 – Nov 2025</span>
+          <div>
+            <h3>TERACODE intelligence Inc.</h3>
+            <p class="role">Software Engineer Intern</p>
+            <p>
+              I worked on J2VM, a virtual machine for embedded systems. I built a C-to-bytecode compiler with
+              a lexer, parser and abstract syntax tree generator, and implemented C constructs using a single
+              stack without malloc.
+            </p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">Aug 2022 – Dec 2022</span>
+          <div>
+            <h3>SUHWOOMS Co., LTD</h3>
+            <p class="role">Software Developer</p>
+            <p>
+              I developed a desktop application for crop management with React and Electron, and built models
+              to screen for pests and assess plant health.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="work" tabindex="-1">
+        <h2 class="rule">Selected projects</h2>
+        <article tabindex="-1" id="robot" class="project">
+          <figure>
+            <img
+              src="assets/portfolio/robot.png"
+              width="1875"
+              height="1125"
+              alt="Floor plan and simulated SLAM map with marker positions"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <h3>Autonomous exploration with TurtleBot4</h3>
+            <p class="area">Robotics</p>
+            <p>
+              A ROS 2 Jazzy system maps indoor spaces with SLAM, navigates with Nav2 and records the positions
+              of ArUco markers. The simulation lets me compare the robot’s map with a known floor plan.
+              Physical navigation and marker accuracy remain unverified.
+            </p>
+            <div class="refs">
+              <a href="https://github.com/JoonSimJoon/turtlebot4-osp-final-project">TurtleBot4 code</a>
+              <a
+                href="https://github.com/JoonSimJoon/turtlebot4-osp-final-project/blob/main/docs/VERIFICATION.md"
+                >Verification</a
+              >
+            </div>
+          </div>
+        </article>
+        <article tabindex="-1" id="audio" class="project">
+          <figure>
+            <img
+              src="assets/portfolio/score.svg"
+              width="420"
+              height="216"
+              alt="Illustration of waveform transients and drum notation"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <h3>band_do</h3>
+            <p class="area">Music information retrieval</p>
+            <p>
+              A desktop practice tool separates a recording into tracks and transcribes the drums into
+              editable notation. A drummer can switch separation modes without losing score edits, then play
+              along with the other instruments.
+            </p>
+            <div class="refs">
+              <a href="https://github.com/JoonSimJoon/band_do">band_do code</a>
+              <a href="https://github.com/JoonSimJoon/band_do#readme">User guide</a>
+            </div>
+          </div>
+        </article>
+        <article tabindex="-1" id="study" class="project">
+          <figure>
+            <img
+              src="assets/portfolio/citation.png"
+              width="3570"
+              height="1769"
+              alt="Histogram of citation ages in 1,414,240 references"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <h3>How Current Is Recent?</h3>
+            <p class="area">Computational bibliometrics</p>
+            <p>
+              Across 200 subject areas, the median age of a cited paper ranged from 3 to 10 years. The
+              analysis covers all 1,414,240 references in 36,608 papers that mention “recent” in their
+              abstracts, including citations the authors never described as recent.
+            </p>
+            <div class="refs">
+              <a href="https://github.com/JoonSimJoon/How-current-is-recent">Study and figures</a>
+              <a href="https://github.com/JoonSimJoon/How-current-is-recent#limitations">Limitations</a>
+            </div>
+          </div>
+        </article>
+        <article tabindex="-1" id="video" class="project">
+          <figure>
+            <img
+              src="assets/portfolio/road.png"
+              width="1039"
+              height="970"
+              alt="Roadproof editing a sample video in a browser"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <h3>Roadproof</h3>
+            <p class="area">Browser-based video processing</p>
+            <p>
+              Roadproof trims a driving video, adds a timestamp and exports the selected clip in the browser.
+              A built-in sample lets anyone try the editor without uploading footage or opening a personal
+              file.
+            </p>
+            <div class="refs">
+              <a href="https://joonsimjoon.github.io/roadproof/">Live demo</a>
+              <a href="https://github.com/JoonSimJoon/roadproof">Roadproof code</a>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="awards" tabindex="-1">
+        <h2 class="rule">Leadership, activities &amp; awards</h2>
+        <div class="entry">
+          <span class="date">2025 – Present</span>
+          <div>
+            <h3>Second President, AIM</h3>
+            <p>AI club of the College of Software, Kookmin University</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2026</span>
+          <div>
+            <h3>Interviewer, International Olympiad in Artificial Intelligence</h3>
+            <p>KITPA</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2026</span>
+          <div>
+            <h3>Finalist, Union of Clubs for Programming Contests</h3>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2024</span>
+          <div>
+            <h3>Finalist, Republic of Korea Navy AI Competition</h3>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2022</span>
+          <div>
+            <h3>Staff member and mentor, Sunrinthon</h3>
+            <p>Sunrin Internet High School</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2021</span>
+          <div>
+            <h3>Trainee, International Olympiad in Informatics</h3>
+            <p>KISEF</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2021</span>
+          <div>
+            <h3>Gold Award, Digital Contents Contest</h3>
+            <p>Sunrin Internet High School</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">2021</span>
+          <div>
+            <h3>Award recipient, Korea Olympiad in Informatics</h3>
+            <p>KIISE</p>
+          </div>
+        </div>
+      </section>
+      <section id="teaching" tabindex="-1">
+        <h2 class="rule">Teaching &amp; consulting</h2>
+        <div class="entry">
+          <span class="date">May 2025 – May 2026</span>
+          <div>
+            <h3>Lead Consultant</h3>
+            <p>Univ Consulting Entrance Center</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">May 2025 – May 2026</span>
+          <div>
+            <h3>Instructor</h3>
+            <p>Megastudy SW Entrance Center</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">Aug 2022 – Nov 2022</span>
+          <div>
+            <h3>Algorithm Research Class Instructor</h3>
+            <p>Sunrin Internet High School</p>
+          </div>
+        </div>
+      </section>
+      <section id="education" tabindex="-1">
+        <h2 class="rule">Education</h2>
+        <div class="entry">
+          <span class="date">Mar 2022 – Present</span>
+          <div>
+            <h3>Kookmin University</h3>
+            <p>B.S. candidate in Computer Science · Seoul, Korea</p>
+          </div>
+        </div>
+        <div class="entry">
+          <span class="date">Mar 2019 – Feb 2022</span>
+          <div>
+            <h3>Sunrin Internet High School</h3>
+            <p>Department of Software · Seoul, Korea</p>
+          </div>
+        </div>
+      </section>
+      <section id="skills" tabindex="-1">
+        <h2 class="rule">Skills</h2>
+        <div class="entry">
+          <h3>Programming</h3>
+          <p>C, C++, TypeScript, JavaScript, Python</p>
+        </div>
+        <div class="entry">
+          <h3>Frameworks &amp; tools</h3>
+          <p>FastAPI, Flask, React, Electron, Next.js, Git, Docker</p>
+        </div>
+        <div class="entry">
+          <h3>AI &amp; data</h3>
+          <p>Neo4j, vLLM, TensorFlow, TensorFlow.js, VTK</p>
+        </div>
+        <div class="entry">
+          <h3>Languages</h3>
+          <p>Korean (native), English (intermediate)</p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap foot">
+        <a href="#home">Back to top</a><a href="/posts/">Blog archive</a
+        ><a href="/projects/">Project archive</a
+        ><a
+          href="https://unsplash.com/photos/a-view-of-a-city-at-night-with-mountains-in-the-background-SS6LxGTin6k"
+          >Seoul photograph by Adam Jang, Unsplash</a
+        ><a href="assets/portfolio/credits.txt">Credits</a>
+      </div>
+    </footer>
+  </body>
+</html>

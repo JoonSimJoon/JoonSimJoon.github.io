@@ -1,0 +1,21 @@
+Joon Sim · Portfolio credits
+
+Seoul photograph by Adam Jang, used under the Unsplash License.
+https://unsplash.com/photos/a-view-of-a-city-at-night-with-mountains-in-the-background-SS6LxGTin6k
+https://unsplash.com/license
+
+Inter and Playfair Display are distributed under the SIL Open Font License.
+The original licenses accompany the fonts in inter-OFL.txt and playfair-OFL.txt.
+
+Project illustrations and sources
+robot.png    TurtleBot4 simulation comparison
+             https://github.com/JoonSimJoon/turtlebot4-osp-final-project
+score.svg    Original waveform and notation illustration for band_do
+             https://github.com/JoonSimJoon/band_do
+citation.png Citation age distribution from How Current Is Recent?
+             https://github.com/JoonSimJoon/How-current-is-recent
+road.png     Roadproof editor in sample mode
+             https://joonsimjoon.github.io/roadproof/
+
+Visual reference for the original portfolio design
+https://jinhac174.github.io/
